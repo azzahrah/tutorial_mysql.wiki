@@ -6,3 +6,4 @@ jika mengalami masalah koneksi dari sqlyog ke mysql 8.0, jalankan perintah dibaw
 3| FLUSH PRIVILEGES;
 
 ```
+[URL Sumber](https://www.rajlama.com.np/blog/solve-sqlyog-connection-error-error-no-2058-plugin-caching-sha2-password-could-not-be-loaded)
