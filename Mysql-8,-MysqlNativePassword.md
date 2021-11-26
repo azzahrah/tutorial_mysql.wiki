@@ -11,3 +11,8 @@ set low security
 ```
 SET GLOBAL validate_password.policy=LOW;
 ```
+
+check variable
+```
+SHOW VARIABLES LIKE 'validate_password%';
+```
